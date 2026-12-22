@@ -1,0 +1,14 @@
+[
+  {
+    "model": "base",
+    "examples": 50,
+    "valid_json_all_fields": 0.0,
+    "rougeL_annotated_field": 0.0
+  },
+  {
+    "model": "finetuned",
+    "examples": 50,
+    "valid_json_all_fields": 1.0,
+    "rougeL_annotated_field": 0.2101643677512153
+  }
+]

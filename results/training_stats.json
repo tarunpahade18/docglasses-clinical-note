@@ -1,0 +1,10 @@
+{
+  "base_model": "unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit",
+  "lora_rank": 16,
+  "learning_rate": 0.0002,
+  "epochs": 1,
+  "train_examples": 599,
+  "training_seconds": 99.93477702140808,
+  "peak_reserved_vram_gib": 7.322265625,
+  "gpu": "Tesla T4"
+}
